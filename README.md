@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/Banner.png" style="width: 100%>
+  <img src="assets/Nexus Graph Neural Network Banner.png" style="width: 100%>
 </p>
 
 # NEXUS / GRAPH
