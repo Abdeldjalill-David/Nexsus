@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/Nexus Graph Neon Network Banner.png">
+</p>
+
 # NEXUS / GRAPH
 
 [![Licence Apache 2.0](https://img.shields.io/badge/licence-Apache%202.0-blue.svg)](LICENSE)
@@ -7,7 +11,7 @@
 [![Kaggle](https://img.shields.io/badge/Kaggle-exécution%20directe-20BEFF.svg)](https://www.kaggle.com/code/torpidoff/nexus-interface?scriptVersionId=387000459)
 [![Open Source](https://img.shields.io/badge/open%20source-oui-3DA639.svg)](LICENSE)
 [![Made in Algeria](https://img.shields.io/badge/made_in-Algérie-006633.svg)](https://www.dz)
-[![🇩🇿 Algeria](https://img.shields.io/badge/%F0%9F%87%A9%F0%9F%87%BF-Algérie-006633.svg)](https://www.dz)
+
 
 [📄 Télécharger le rapport final (PDF)](Rapport_final/RapportRCRFinale.pdf)
 
