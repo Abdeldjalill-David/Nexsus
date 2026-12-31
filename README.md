@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/Nexus Graph Neon Network Banner.png">
+  <img src="assets/Banner.png" style="width: 100%>
 </p>
 
 # NEXUS / GRAPH
